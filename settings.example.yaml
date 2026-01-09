@@ -1,0 +1,40 @@
+defaults:
+  # Target ASIC temperature range
+  tempLow: 61
+  tempHigh: 65
+  tempCutoff: 70
+
+  # Don't allow max power to be exceeded
+  maxPower: 24
+
+  # Voltage regulator temperature high
+  vrTempHigh: 97
+
+  # Frequency step size
+  frequencyStep: 25
+
+  # Voltage step size
+  voltageStep: 10
+
+  # Metrics interval in seconds
+  metricsInterval: 10
+
+  # Expected hash rate factor
+  expectedHashRateFactor: 0.95
+
+  # Error target
+  errorTarget: 0.05
+
+  # Number of samples for T1 & T2 intervals
+  tuningSamples: 6
+
+  # Number of samples to take before adjusting frequency
+  adjustmentSamples: 90
+
+  # Station ID for weather API, see weather.gov for your local station ID
+  stationID: "KGJT"
+
+# Overrides for specific hostnames. maxPower, tempLow, tempHigh, tempCutoff can be overridden.
+overrides:
+  Gamma_ss2:
+    maxPower: 24

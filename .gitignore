@@ -1,0 +1,5 @@
+vendor
+.vscode
+config.db
+Arduino/temp/wifi_credentials.h
+settings.yaml

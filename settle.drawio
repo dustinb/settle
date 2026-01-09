@@ -1,0 +1,87 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="78u3iKy7GYbvXJrrLY9R">
+        <mxGraphModel dx="988" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="#000000" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="ZX_nutSp0-_WoOKBOLL--2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="295" y="660"/>
+                            <mxPoint x="295" y="660"/>
+                        </Array>
+                        <mxPoint x="315" y="660" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--2" value="&lt;div&gt;Starting&lt;/div&gt;Configuration" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="600" width="120" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="ZX_nutSp0-_WoOKBOLL--5" target="ZX_nutSp0-_WoOKBOLL--8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--4" value="Adjustment Interval" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="ZX_nutSp0-_WoOKBOLL--3" connectable="0" vertex="1">
+                    <mxGeometry x="0.2333" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--5" value="&lt;div&gt;Collect Metrics&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+                    <mxGeometry x="315" y="600" width="120" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="ZX_nutSp0-_WoOKBOLL--5" target="ZX_nutSp0-_WoOKBOLL--5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="ZX_nutSp0-_WoOKBOLL--8" target="ZX_nutSp0-_WoOKBOLL--10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--19" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="ZX_nutSp0-_WoOKBOLL--18" connectable="0" vertex="1">
+                    <mxGeometry x="-0.0114" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--8" value="&lt;div&gt;Frequency&lt;/div&gt;Adjustment" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="600" width="120" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="ZX_nutSp0-_WoOKBOLL--10" target="ZX_nutSp0-_WoOKBOLL--17" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--10" value="&lt;div&gt;T1&lt;/div&gt;&lt;div&gt;Efficiency&lt;/div&gt;&lt;div&gt;Voltage Step Down&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="430" width="120" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--11" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="ZX_nutSp0-_WoOKBOLL--8" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="670" y="790" as="sourcePoint"/>
+                        <mxPoint x="520" y="550" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--12" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="180" y="790" as="sourcePoint"/>
+                        <mxPoint x="670" y="790" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--13" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="ZX_nutSp0-_WoOKBOLL--12" connectable="0" vertex="1">
+                    <mxGeometry x="0.3823" y="-2" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--14" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="ZX_nutSp0-_WoOKBOLL--2" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="180" y="790" as="sourcePoint"/>
+                        <mxPoint x="160" y="730" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="ZX_nutSp0-_WoOKBOLL--17" target="ZX_nutSp0-_WoOKBOLL--2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--16" value="New Configuration" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="ZX_nutSp0-_WoOKBOLL--15" connectable="0" vertex="1">
+                    <mxGeometry x="-0.2924" y="2" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ZX_nutSp0-_WoOKBOLL--17" value="&lt;div&gt;T2&lt;/div&gt;&lt;div&gt;Error Correction&lt;/div&gt;&lt;div&gt;Voltage Step Up&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="430" width="120" height="120" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
