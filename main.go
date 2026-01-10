@@ -45,7 +45,7 @@ func main() {
 	metricsPoll := time.NewTicker(settings.MetricsTime)
 
 	// Periodic network scan for any Bitaxe IP changes
-	networkPoll := time.NewTicker(10 * time.Minute)
+	networkPoll := time.NewTicker(20 * time.Minute)
 
 	log.Printf("Metrics interval: %s", settings.MetricsTime)
 	log.Printf("Tuning interval: %s", time.Duration(settings.TuningSamples)*settings.MetricsTime)
