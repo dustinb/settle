@@ -84,5 +84,5 @@ void loop() {
   Serial.print("Humidity: ");
   Serial.println(currentHumidity);
   
-  delay(1500);
+  delay(5000);
 }
