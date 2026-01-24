@@ -32,7 +32,7 @@ overrides:
     maxPower: 24
 ```
 
-I'm running Settle 24/7 controlling 7 Bitaxe, streaming it live here https://www.youtube.com/watch?v=ntNntwjHYLM
+I'm running Settle 24/7 controlling 7 Bitaxe, streaming it live here https://www.youtube.com/watch?v=esVFoYOG2IY
 
 # Running
 
