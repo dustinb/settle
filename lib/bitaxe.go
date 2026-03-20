@@ -129,7 +129,13 @@ func ScanNetwork(hostnames map[string]bool) []string {
 				if info.Hostname == "" {
 					return
 				}
-
+				settings := GetSettings(info.Hostname)
+				log.Printf("Hostname: %s", info.Hostname)
+				log.Printf("Settings: %v", settings)
+				if settings.Skip {
+					log.Printf("Skipping Bitaxe: %s", info.Hostname)
+					return
+				}
 				_, scanAll := hostnames["all"]
 				_, scanHostname := hostnames[info.Hostname]
 				if !scanAll && !scanHostname {

@@ -8,6 +8,7 @@ import (
 )
 
 type Settings struct {
+	Skip                   bool    `yaml:"skip"`
 	TempLow                float64 `yaml:"tempLow"`
 	TempHigh               float64 `yaml:"tempHigh"`
 	TempCutoff             float64 `yaml:"tempCutoff"`
@@ -51,6 +52,9 @@ func GetSettings(hostname string) Settings {
 	// Check for overrides and merge any overrides with the default settings
 	overrideSettings, ok := settingsFile.Overrides[hostname]
 	if ok {
+		if overrideSettings.Skip {
+			defaultSettings.Skip = true
+		}
 		if overrideSettings.TempLow != 0 {
 			defaultSettings.TempLow = overrideSettings.TempLow
 		}
